@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Medical Program Registration</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f7fb;
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            max-width: 800px;
+            margin: 30px auto;
+            background: #fff;
+            padding: 25px 30px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        h2 {
+            text-align: center;
+            color: #003366;
+        }
+        label {
+            font-weight: bold;
+            display: block;
+            margin-top: 15px;
+        }
+        input, textarea, select {
+            width: 100%;
+            padding: 10px;
+            margin-top: 6px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+        textarea {
+            resize: vertical;
+        }
+        .note {
+            font-size: 13px;
+            color: #555;
+        }
+        button {
+            margin-top: 25px;
+            background: #003366;
+            color: #fff;
+            border: none;
+            padding: 12px;
+            width: 100%;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+        button:hover {
+            background: #0055aa;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>Medical Education Program – Registration Form</h2>
+
+    <form action="/submit-registration/" method="POST" enctype="multipart/form-data">
+        <!-- Basic Info -->
+        <label>Full Name</label>
+        <input type="text" name="full_name" required>
+
+        <label>Email Address</label>
+        <input type="email" name="email" required>
+
+        <label>Phone Number</label>
+        <input type="tel" name="phone" required>
+
+        <label>Country</label>
+        <input type="text" name="country" required>
+
+        <!-- Document Uploads -->
+
+        <label>Undergraduate Degree Certificate</label>
+        <input type="file" name="ug_certificate" accept=".pdf,.jpg,.png" required>
+        <div class="note">Proof of completion of your undergraduate degree.</div>
+
+        <label>Academic Transcripts</label>
+        <input type="file" name="transcripts" accept=".pdf,.jpg,.png" required>
+        <div class="note">Detailed mark sheets of your undergraduate program.</div>
+
+        <label>Passport</label>
+        <input type="file" name="passport" accept=".pdf,.jpg,.png" required>
+        <div class="note">Valid passport for the duration of the course.</div>
+
+        <label>Curriculum Vitae (CV)</label>
+        <input type="file" name="cv" accept=".pdf,.doc,.docx" required>
+        <div class="note">Include medical education, clinical and radiology exposure.</div>
+
+        <label>Proof of English Proficiency (Optional)</label>
+        <input type="file" name="english_proof" accept=".pdf,.jpg,.png">
+        <div class="note">IELTS (min 6.5 / 7.0 preferred) or OET.</div>
+
+        <label>Reference Letters</label>
+        <input type="file" name="references" accept=".pdf,.doc,.docx" required>
+        <div class="note">From professors or medical supervisors.</div>
+
+        <label>Statement of Purpose (SOP)</label>
+        <textarea name="sop" rows="5" placeholder="Write your Statement of Purpose here..." required></textarea>
+
+        <label>Work Experience Certificates</label>
+        <input type="file" name="work_experience" accept=".pdf,.jpg,.png">
+        <div class="note">Attach if you have prior clinical/radiology experience.</div>
+
+        <button type="submit">Submit Registration</button>
+    </form>
+</div>
+
+</body>
+</html>
